@@ -111,7 +111,7 @@ dummy_model.fit(X_train, y_train)
 dummy_predictions = dummy_model.predict(X_test)
 
 print("\nDummy Classifier")
-
+# ! DummyClassifier shows how much your model improves on a simple guess
 print("Accuracy:")
 print(
     accuracy_score(

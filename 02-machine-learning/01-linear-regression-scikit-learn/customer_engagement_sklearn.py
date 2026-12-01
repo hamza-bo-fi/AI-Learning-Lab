@@ -62,11 +62,11 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 scaler = StandardScaler()  # Standardizes the features
 
-# Calculates the training means and standard deviations,
-# then standardizes the training data
+# Calculates the training means and standard deviations ==> Fit
+# then standardizes the training data ==> transform
 X_train_scaled = scaler.fit_transform(X_train)
 
-# Standardizes the test data using the training statistics
+# Standardizes the test data using the training statistics ==> transform
 X_test_scaled = scaler.transform(X_test)
 
 # print(X_train_scaled)
@@ -79,11 +79,11 @@ X_test_scaled = scaler.transform(X_test)
 
 model = LinearRegression()
 
-model.fit(X_train_scaled, y_train)
+model.fit(X_train_scaled, y_train)  # ==> fit = trains the linear regression model
 
-weights = model.coef_
-bias = model.intercept_
-
+weights = model.coef_  # a
+bias = model.intercept_  # b
+# y = aX + b
 age_weight = weights[0]
 income_weight = weights[1]
 purchases_weight = weights[2]
@@ -154,7 +154,7 @@ print(test_mse)
 
 print("RMSE:")
 print(test_rmse)
-
+# @ The gap between MAE and RMSE gives you a clue that some mistakes are bigger than others.
 print("R2:")
 print(test_r2)
 
@@ -200,7 +200,7 @@ print(test_r2)
 # the same mean score for both customers.
 # However, this result is not reliable because
 # the test set contains only two observations.
-
+# @ R² asks: how much better is my model than guessing the average every time?
 # | Tool      | Question answered                                              |
 # | --------- | -------------------------------------------------------------- |
 # | Residuals | What happened for each customer?                               |

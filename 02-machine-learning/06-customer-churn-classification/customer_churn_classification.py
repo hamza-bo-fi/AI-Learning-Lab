@@ -218,7 +218,7 @@ transformed_feature_names = (
     trained_preprocessor.get_feature_names_out()
 )
 
-feature_coefficients = pd.Series(
+feature_coefficients = pd.Series(  # a - Weights
     trained_model.coef_[0],
     index=transformed_feature_names,
 )
