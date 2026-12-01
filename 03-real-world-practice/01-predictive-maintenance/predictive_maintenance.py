@@ -4,13 +4,13 @@ from pathlib import Path
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import accuracy_score
 from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.dummy import DummyClassifier
 
 from sklearn.metrics import (
+    accuracy_score,
     precision_score,
     recall_score,
     f1_score,
@@ -232,7 +232,7 @@ test_f1 = f1_score(
 )
 
 test_confusion_matrix = confusion_matrix(
-    y_test,
+    y_test,     
     test_predictions,
 )
 
@@ -262,5 +262,87 @@ print(test_confusion_matrix)
 #  [  73   12]]
 
 
+# > Now we see on the model that currently misses 73 of 85 failures, so now we should directly attack that problem.
 
-# TODO : # the columns that have the impact in the failer ??
+balanced_pipeline = Pipeline(
+    [
+        (
+            "preprocessor",
+            preprocessor,
+        ),
+        (
+            "model",
+            LogisticRegression(
+                class_weight="balanced",
+                max_iter=1000,
+            ),
+        ),
+    ]
+)
+
+balanced_pipeline.fit(
+    X_train,
+    y_train,
+)
+
+balanced_predictions = balanced_pipeline.predict(X_test)
+
+balanced_precision = precision_score(
+    y_test,
+    balanced_predictions,
+    zero_division=0,
+)
+
+balanced_recall = recall_score(
+    y_test,
+    balanced_predictions,
+    zero_division=0,
+)
+
+balanced_f1 = f1_score(
+    y_test,
+    balanced_predictions,
+    zero_division=0,
+)
+
+balanced_confusion_matrix = confusion_matrix(
+    y_test,
+    balanced_predictions,
+)
+
+print("Balanced Precision:", end="")
+print(balanced_precision)
+
+print("Balanced Recall:", end="")
+print(balanced_recall)
+
+print("Balanced F1:", end="")
+print(balanced_f1)
+
+print("Balanced Confusion Matrix:")
+print(balanced_confusion_matrix)
+
+
+# Rank input features by their absolute logistic-regression coefficient. Numerical
+# features are standardized, so coefficient magnitudes are comparable; type
+# coefficients refer to the one-hot encoded product types.
+balanced_model = balanced_pipeline.named_steps["model"]
+feature_names = preprocessor.get_feature_names_out()
+failure_impact = pd.Series(
+    balanced_model.coef_[0],
+    index=feature_names,
+    name="failure impact",
+).sort_values(key=abs, ascending=False)
+
+print("\nFeature impact on predicted failure (balanced logistic regression):")
+print(failure_impact.to_string())
+
+# Step 6: Compare ordinary and balanced logistic regression
+
+ordinary = test_confusion_matrix
+balanced = balanced_confusion_matrix
+
+print("\nOrdinary -> Balanced")
+print("Failures caught:", ordinary[1, 1], "->", balanced[1, 1])
+print("Failures missed:", ordinary[1, 0], "->", balanced[1, 0])
+print("False alarms:", ordinary[0, 1], "->", balanced[0, 1])
