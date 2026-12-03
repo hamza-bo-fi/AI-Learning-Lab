@@ -1,0 +1,848 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Model parameters and metrics)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 9 0 R 12 0 R 15 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 3759
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 10 Tf 12 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 785 Tm (AI-LEARNING-LAB    /    MODEL PARAMETERS AND METRICS) Tj T* ET
+BT /F2 27 Tf 32.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 730 Tm (How does a model predict?) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 39 Tm (Machine learning   /   Quick reference) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 517 39 Tm (1/3) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 665 Tm (Worked example) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 640 Tm (A delivery model learns this rule from earlier trips: predicted minutes = 10 + 2 \327 distance in) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 622 Tm (km.) Tj T* ET
+.141176 .333333 .380392 rg
+n 48 566 499 31 re f*
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 60 575 Tm (Distance) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 222 575 Tm (Calculation) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 389 575 Tm (Predicted time) Tj T* ET
+.921569 .952941 .94902 rg
+n 48 535 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 544 Tm (0 km) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 222 544 Tm (10 + 2 \327 0) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 389 544 Tm (10 minutes) Tj T* ET
+.964706 .972549 .972549 rg
+n 48 504 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 513 Tm (5 km) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 222 513 Tm (10 + 2 \327 5) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 389 513 Tm (20 minutes) Tj T* ET
+.921569 .952941 .94902 rg
+n 48 473 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 482 Tm (6 km) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 222 482 Tm (10 + 2 \327 6) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 389 482 Tm (22 minutes) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 419 Tm (Weight  /  2 minutes per km) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 394 Tm (Compare 5 km and 6 km. One extra kilometre adds two minutes. A positive weight raises the) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 376 Tm (prediction when the input grows. A negative weight lowers it, with other inputs held fixed.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 310 Tm (Bias  /  10 minutes) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 285 Tm (Also called the intercept. It gives the prediction at zero distance. Raising it from 10 to 12) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 267 Tm (would add two minutes to every prediction.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 214 Tm (Quick reference) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 189 Tm (During training, fit\(\) learns the weight and bias. To judge the model, test its predictions on) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 171 Tm (examples it has not seen. For a number such as delivery time, use the errors on page 2. For) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 153 Tm (a class such as machine failure, use the counts and scores on page 3.) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595 842 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+510 33 44 20 re
+f*
+BT
+/F1-0 10 Tf
+12 TL
+ET
+0.1 0.21 0.27 rg
+BT
+1 0 0 1 517 39 Tm
+(1\0574) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 11 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 4874
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 10 Tf 12 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 785 Tm (AI-LEARNING-LAB    /    MODEL PARAMETERS AND METRICS) Tj T* ET
+BT /F2 27 Tf 32.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 730 Tm (How far off was the number?) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 39 Tm (Machine learning   /   Quick reference) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 517 39 Tm (2/3) Tj T* ET
+.141176 .333333 .380392 rg
+n 48 656 499 31 re f*
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 60 665 Tm (Delivery) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 153 665 Tm (Actual) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 245 665 Tm (Predicted) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 336 665 Tm (Residual \(actual - predicted\)) Tj T* ET
+.921569 .952941 .94902 rg
+n 48 625 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 634 Tm (A) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 153 634 Tm (10 min) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 245 634 Tm (9 min) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 336 634 Tm (+1 min) Tj T* ET
+.964706 .972549 .972549 rg
+n 48 594 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 603 Tm (B) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 153 603 Tm (20 min) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 245 603 Tm (22 min) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 336 603 Tm (-2 min) Tj T* ET
+.921569 .952941 .94902 rg
+n 48 563 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 572 Tm (C) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 153 572 Tm (30 min) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 245 572 Tm (27 min) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 336 572 Tm (+3 min) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 515 Tm (Residuals  /  Check individual mistakes) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 490 Tm (Positive means the estimate was too low. Negative means it was too high. Plot residuals) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 472 Tm (against predictions. If long trips mostly have positive residuals, the model tends to) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 454 Tm (underestimate them.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 417 Tm (MAE  /  Mean absolute error) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 392 Tm (\(1 + 2 + 3\) \367 3 = 2 minutes. Ignore the signs and average the sizes. Predictions were off by) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 374 Tm (two minutes on average. Decide whether that is acceptable for the job.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 332 Tm (MSE  /  Mean squared error) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 307 Tm (\(1\262 + 2\262 + 3\262\) \367 3 = 14/3, about 4.67 minutes\262. A three-minute miss contributes 9 to the sum. A) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 289 Tm (one-minute miss contributes 1. Training with MSE gives large misses more influence.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 233 Tm (RMSE  /  Root mean squared error) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 208 Tm (The square root of 14/3 is about 2.16 minutes. RMSE keeps the emphasis on larger errors) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 190 Tm (and brings the result back to minutes. For MAE, MSE and RMSE, lower is better and zero is) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 172 Tm (perfect.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 141 Tm (R\262  /  Compare with predicting the average) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 116 Tm (The actual average is 20. Always predicting 20 gives squared errors of 100 + 0 + 100 = 200.) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 98 Tm (Our model gives 14. R\262 = 1 - 14/200 = 0.93. A score of 1 is perfect, 0 matches the average) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 80 Tm (baseline, and a negative score is worse.) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595 842 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+510 33 44 20 re
+f*
+BT
+/F1-0 10 Tf
+12 TL
+ET
+0.1 0.21 0.27 rg
+BT
+1 0 0 1 517 39 Tm
+(2\0574) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 14 0 R
+/F2 8 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 5893
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 10 Tf 12 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 785 Tm (AI-LEARNING-LAB    /    MODEL PARAMETERS AND METRICS) Tj T* ET
+BT /F2 27 Tf 32.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 730 Tm (Did we catch the failures?) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 39 Tm (Machine learning   /   Quick reference) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 517 39 Tm (3/3) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 686 Tm (Flag a machine when its failure probability is 0.49 or higher.) Tj T* ET
+.141176 .333333 .380392 rg
+n 48 633 499 31 re f*
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 60 642 Tm (Machine) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 225 642 Tm (A) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 291 642 Tm (B) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 358 642 Tm (C) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 425 642 Tm (D) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 490 642 Tm (E) Tj T* ET
+.921569 .952941 .94902 rg
+n 48 602 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 611 Tm (Failure probability) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 225 611 Tm (0.72) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 291 611 Tm (0.28) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 358 611 Tm (0.50) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 425 611 Tm (0.49) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 490 611 Tm (0.91) Tj T* ET
+.964706 .972549 .972549 rg
+n 48 571 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 580 Tm (Actually failed?) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 225 580 Tm (Yes) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 291 580 Tm (No) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 358 580 Tm (No) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 425 580 Tm (Yes) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 490 580 Tm (Yes) Tj T* ET
+.921569 .952941 .94902 rg
+n 48 540 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 549 Tm (Flagged?) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 225 549 Tm (Yes) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 291 549 Tm (No) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 358 549 Tm (Yes) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 425 549 Tm (Yes) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 490 549 Tm (Yes) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 498 Tm (Confusion matrix  /  Count the four outcomes) Tj T* ET
+.141176 .333333 .380392 rg
+n 48 447 499 31 re f*
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 60 456 Tm (Actual class) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 218 456 Tm (Predicted healthy) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+1 1 1 rg
+BT 1 0 0 1 380 456 Tm (Predicted failure) Tj T* ET
+.921569 .952941 .94902 rg
+n 48 416 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 425 Tm (Healthy) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 218 425 Tm (1 correct \(B\)) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 380 425 Tm (1 false alarm \(C\)) Tj T* ET
+.964706 .972549 .972549 rg
+n 48 385 499 31 re f*
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 60 394 Tm (Failure) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 218 394 Tm (0 missed) Tj T* ET
+BT /F1 11 Tf 13.2 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 380 394 Tm (3 caught \(A, D, E\)) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 343 Tm (Recall  /  How many failures did we catch?) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 318 Tm (3 caught \367 3 actual failures = 100%. Use recall when missing a failure is costly.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 282 Tm (Precision  /  How many alerts were correct?) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 257 Tm (3 caught \367 4 alerts = 75%. One alert sent us to a healthy machine.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 220 Tm (F1  /  Combine precision and recall) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 195 Tm (2 \327 precision \327 recall \367 \(precision + recall\) = 2 \327 0.75 \327 1 \367 1.75 = 0.86, rounded. Higher is) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 177 Tm (better. F1 reaches 1 when both precision and recall reach 1.) Tj T* ET
+BT /F2 16 Tf 19.2 TL ET
+.031373 .470588 .427451 rg
+BT 1 0 0 1 48 142 Tm (ROC-AUC  /  How well do the scores rank machines?) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 117 Tm (Compare each of 3 failures with each of 2 healthy machines. Failures score higher in 5 of 6) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 99 Tm (pairs. Only D ranks below healthy C. AUC = 5/6 = 0.83. Perfect ranking scores 1;) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 81 Tm (chance-level ranking averages 0.5. Changing the threshold can change recall and F1 while) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.098039 .215686 .27451 rg
+BT 1 0 0 1 48 63 Tm (leaving AUC unchanged.) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595 842 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+510 33 44 20 re
+f*
+BT
+/F1-0 10 Tf
+12 TL
+ET
+0.1 0.21 0.27 rg
+BT
+1 0 0 1 517 39 Tm
+(3\0574) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font <<
+/F1 17 0 R
+/F1-0 18 0 R
+/F2 19 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 4049
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 10 Tf 12 TL ET
+0 .431373 .403922 rg
+BT 1 0 0 1 46 790 Tm (AI-LEARNING-LAB    /    CLASSIFICATION) Tj T* ET
+BT /F2 33 Tf 39.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 737 Tm (ROC-AUC by hand) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 703 Tm (Does the model give higher failure scores to machines that actually fail?) Tj T* ET
+BT /F2 18 Tf 21.6 TL ET
+0 .431373 .403922 rg
+BT 1 0 0 1 46 640 Tm (1. Read the failure scores) Tj T* ET
+BT /F2 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 607 Tm (Actually failed) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 205 607 Tm (A = 0.72       D = 0.49       E = 0.91) Tj T* ET
+BT /F2 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 579 Tm (Stayed healthy) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 205 579 Tm (B = 0.28       C = 0.50) Tj T* ET
+BT /F2 18 Tf 21.6 TL ET
+0 .431373 .403922 rg
+BT 1 0 0 1 46 521 Tm (2. Compare every failed machine with each healthy one) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 491 Tm (Award 1 point if the failed machine scores higher, 0 if lower, and \275 for a tie.) Tj T* ET
+.133333 .337255 .360784 rg
+n 46 440 503 32 re f*
+BT /F2 12 Tf 14.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 55 450 Tm (Failed machine) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 184 450 Tm (Healthy B \(0.28\)) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 315 450 Tm (Healthy C \(0.50\)) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+1 1 1 rg
+BT 1 0 0 1 456 450 Tm (Points) Tj T* ET
+.909804 .94902 .941176 rg
+n 46 408 503 32 re f*
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 55 418 Tm (A \(0.72\)) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 184 418 Tm (0.72 > 0.28) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 315 418 Tm (0.72 > 0.50) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 456 418 Tm (1 + 1 = 2) Tj T* ET
+.952941 .968627 .964706 rg
+n 46 376 503 32 re f*
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 55 386 Tm (D \(0.49\)) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 184 386 Tm (0.49 > 0.28) Tj T* ET
+BT /F2 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 315 386 Tm (0.49 < 0.50) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 456 386 Tm (1 + 0 = 1) Tj T* ET
+.909804 .94902 .941176 rg
+n 46 344 503 32 re f*
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 55 354 Tm (E \(0.91\)) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 184 354 Tm (0.91 > 0.28) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 315 354 Tm (0.91 > 0.50) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 456 354 Tm (1 + 1 = 2) Tj T* ET
+BT /F1 12 Tf 14.4 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 313 Tm (The one missed point is D versus C. Healthy C scored slightly higher.) Tj T* ET
+BT /F2 18 Tf 21.6 TL ET
+0 .431373 .403922 rg
+BT 1 0 0 1 46 256 Tm (3. Divide the points by the number of pairs) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 224 Tm (Possible pairs = 3 failed \327 2 healthy = 6) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 200 Tm (Points earned = 2 + 1 + 2 = 5) Tj T* ET
+BT /F2 22 Tf 26.4 TL ET
+0 .431373 .403922 rg
+BT 1 0 0 1 46 155 Tm (ROC-AUC = 5 \367 6 = 0.833 \(rounded\)) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 109 Tm (In 5 of the 6 pairs, the failed machine had the higher score.) Tj T* ET
+BT /F1 13 Tf 15.6 TL ET
+.12549 .215686 .270588 rg
+BT 1 0 0 1 46 84 Tm (That 83.3% measures how well the scores rank these machines.) Tj T* ET
+ 
+
+Q
+q
+0.0 0.0 595 842 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+510 33 44 20 re
+f*
+BT
+/F1-0 10 Tf
+12 TL
+ET
+0.1 0.21 0.27 rg
+BT
+1 0 0 1 517 39 Tm
+(4\0574) Tj
+T*
+ET
+BT
+1 0 0 1 48 39 Tm
+(Machine learning   \057   Quick reference) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000015 00000 n 
+0000000092 00000 n 
+0000000171 00000 n 
+0000000220 00000 n 
+0000000453 00000 n 
+0000004264 00000 n 
+0000004371 00000 n 
+0000004478 00000 n 
+0000004590 00000 n 
+0000004825 00000 n 
+0000009752 00000 n 
+0000009860 00000 n 
+0000010096 00000 n 
+0000016042 00000 n 
+0000016150 00000 n 
+0000016388 00000 n 
+0000020490 00000 n 
+0000020598 00000 n 
+0000020706 00000 n 
+trailer
+<<
+/Size 20
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+20819
+%%EOF
